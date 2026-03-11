@@ -1,0 +1,39 @@
+﻿<Window x:Class="MathGame.FinalScoreWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MathGame"
+        mc:Ignorable="d"
+        Title="FinalScoreWindow" Height="650" Width="800"
+        Closing="Window_Closing">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="Images/end.jpg" Stretch="Fill"/>
+        </Grid.Background>
+        <Border Background="#CCFFFFFF"
+                CornerRadius="20"
+                Margin="60">
+            <StackPanel Margin="30">
+
+                <TextBlock Text="Game Over" FontSize="30" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <TextBlock x:Name="lblName" FontSize="20" Margin="0,8"/>
+
+                <TextBlock x:Name="lblAge" FontSize="20" Margin="0,8"/>
+
+                <TextBlock x:Name="lblGameType" FontSize="20" Margin="0,8"/>
+
+                <TextBlock x:Name="lblCorrect" FontSize="20" Margin="0,8"/>
+
+                <TextBlock x:Name="lblIncorrect" FontSize="20" Margin="0,8"/>
+
+                <TextBlock x:Name="lblTime" FontSize="20" Margin="0,8"/>
+
+                <Button x:Name="btnReturn" Content="Return to Main Menu" Height="45" Width="200" 
+                FontSize="18" FontWeight="Bold" Margin="0,30,0,0" HorizontalAlignment="Center"
+                Background="#6DBE45" Click="btnReturn_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
